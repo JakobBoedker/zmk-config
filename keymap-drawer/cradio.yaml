@@ -1,0 +1,355 @@
+layout: {zmk_keyboard: cradio}
+layers:
+  Base:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - {t: A, h: Win}
+  - {t: S, h: Alt}
+  - {t: D, h: Ctrl}
+  - {t: F, h: Shift}
+  - G
+  - H
+  - {t: J, h: Shift}
+  - {t: K, h: Ctrl}
+  - {t: L, h: Alt}
+  - {t: '''', h: Win}
+  - {t: Z, h: Button}
+  - {t: X, h: AltGr}
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - {t: ., h: AltGr}
+  - {t: /, h: Button}
+  - {t: Space, h: Nav}
+  - {t: Tab, h: Mouse}
+  - {t: Enter, h: Sym}
+  - {t: Bksp, h: Num}
+  Extra:
+  - Q
+  - W
+  - E
+  - R
+  - T
+  - Y
+  - U
+  - I
+  - O
+  - P
+  - {t: A, h: Win}
+  - {t: S, h: Alt}
+  - {t: D, h: Ctrl}
+  - {t: F, h: Shift}
+  - G
+  - H
+  - {t: J, h: Shift}
+  - {t: K, h: Ctrl}
+  - {t: L, h: Alt}
+  - {t: '''', h: Win}
+  - {t: Z, h: Button}
+  - {t: X, h: AltGr}
+  - C
+  - V
+  - B
+  - N
+  - M
+  - ','
+  - {t: ., h: AltGr}
+  - {t: /, h: Button}
+  - {t: Space, h: Nav}
+  - {t: Tab, h: Mouse}
+  - {t: Enter, h: Sym}
+  - {t: Bksp, h: Num}
+  Tap: [Q, W, F, P, B, J, L, U, Y, '''', A, R, S, T, G, M, N, E, I, O, Z, X, C, D, V, K, H, ',', ., /, Space, Tab, Enter, Bksp]
+  Button:
+  - Undo
+  - Cut
+  - Copy
+  - Paste
+  - Redo
+  - Redo
+  - Paste
+  - Copy
+  - Cut
+  - Undo
+  - Win
+  - Alt
+  - Ctrl
+  - Shift
+  - ''
+  - ''
+  - Shift
+  - Ctrl
+  - Alt
+  - Win
+  - {t: Undo, type: held}
+  - Cut
+  - Copy
+  - Paste
+  - Redo
+  - Redo
+  - Paste
+  - Copy
+  - Cut
+  - Undo
+  - L Click
+  - R Click
+  - R Click
+  - L Click
+  Nav:
+  - {t: Boot, s: tap 2×}
+  - {t: Tap, s: tap 2×}
+  - {t: Extra, s: tap 2×}
+  - {t: Base, s: tap 2×}
+  - ''
+  - Redo
+  - Paste
+  - Copy
+  - Cut
+  - Undo
+  - Win
+  - Alt
+  - Ctrl
+  - Shift
+  - ''
+  - {t: Caps Word, s: Caps}
+  - ←
+  - ↓
+  - ↑
+  - →
+  - ''
+  - AltGr
+  - {t: Num, s: tap 2×}
+  - {t: Nav, s: tap 2×}
+  - ''
+  - Ins
+  - Home
+  - PgDn
+  - PgUp
+  - End
+  - {type: held}
+  - ''
+  - Enter
+  - Bksp
+  Mouse:
+  - {t: Boot, s: tap 2×}
+  - {t: Tap, s: tap 2×}
+  - {t: Extra, s: tap 2×}
+  - {t: Base, s: tap 2×}
+  - ''
+  - Redo
+  - Paste
+  - Copy
+  - Cut
+  - Undo
+  - Win
+  - Alt
+  - Ctrl
+  - Shift
+  - ''
+  - ''
+  - F13
+  - F14
+  - F15
+  - Mouse →
+  - ''
+  - AltGr
+  - {t: Sym, s: tap 2×}
+  - {t: Mouse, s: tap 2×}
+  - ''
+  - ''
+  - Wheel ←
+  - Wheel ↓
+  - Wheel ↑
+  - Wheel →
+  - ''
+  - {type: held}
+  - R Click
+  - L Click
+  Media:
+  - {t: Boot, s: tap 2×}
+  - {t: Tap, s: tap 2×}
+  - {t: Extra, s: tap 2×}
+  - {t: Base, s: tap 2×}
+  - ''
+  - RGB TOG
+  - RGB EFF
+  - RGB HUI
+  - RGB SAI
+  - RGB BRI
+  - Win
+  - Alt
+  - Ctrl
+  - Shift
+  - ''
+  - EP TOG
+  - Prev
+  - Vol −
+  - Vol +
+  - Next
+  - ''
+  - AltGr
+  - {t: Fun, s: tap 2×}
+  - {t: Media, s: tap 2×}
+  - ''
+  - {t: OUT TOG, s: OUT USB}
+  - {t: BT, h: '0', s: clear BT 0}
+  - {t: BT, h: '1', s: clear BT 1}
+  - {t: BT, h: '2', s: clear BT 2}
+  - {t: BT, h: '3', s: clear BT 3}
+  - {type: held}
+  - {type: held}
+  - Stop
+  - Play/Pause
+  Num:
+  - '['
+  - '7'
+  - '8'
+  - '9'
+  - ']'
+  - ''
+  - {t: Base, s: tap 2×}
+  - {t: Extra, s: tap 2×}
+  - {t: Tap, s: tap 2×}
+  - {t: Boot, s: tap 2×}
+  - ;
+  - '4'
+  - '5'
+  - '6'
+  - '='
+  - ''
+  - Shift
+  - Ctrl
+  - Alt
+  - Win
+  - '`'
+  - '1'
+  - '2'
+  - '3'
+  - \
+  - ''
+  - {t: Num, s: tap 2×}
+  - {t: Nav, s: tap 2×}
+  - AltGr
+  - ''
+  - '0'
+  - '-'
+  - ''
+  - {type: held}
+  Sym:
+  - '{'
+  - '&'
+  - '*'
+  - (
+  - '}'
+  - ''
+  - {t: Base, s: tap 2×}
+  - {t: Extra, s: tap 2×}
+  - {t: Tap, s: tap 2×}
+  - {t: Boot, s: tap 2×}
+  - ':'
+  - $
+  - '%'
+  - ^
+  - +
+  - ''
+  - Shift
+  - Ctrl
+  - Alt
+  - Win
+  - '~'
+  - '!'
+  - '@'
+  - '#'
+  - '|'
+  - ''
+  - {t: Sym, s: tap 2×}
+  - {t: Mouse, s: tap 2×}
+  - AltGr
+  - ''
+  - )
+  - _
+  - {type: held}
+  - ''
+  Fun:
+  - F12
+  - F7
+  - F8
+  - F9
+  - PrtSc
+  - ''
+  - {t: Base, s: tap 2×}
+  - {t: Extra, s: tap 2×}
+  - {t: Tap, s: tap 2×}
+  - {t: Boot, s: tap 2×}
+  - F11
+  - F4
+  - F5
+  - F6
+  - ScrLk
+  - ''
+  - Shift
+  - Ctrl
+  - Alt
+  - Win
+  - F10
+  - F1
+  - F2
+  - F3
+  - Pause
+  - ''
+  - {t: Fun, s: tap 2×}
+  - {t: Media, s: tap 2×}
+  - AltGr
+  - ''
+  - Space
+  - Tab
+  - {type: held}
+  - {type: held}
+combos:
+- p: [30, 31]
+  k: {t: Esc, h: Media}
+  l: [Base]
+- p: [30, 31]
+  k: {t: Esc, h: Media}
+  l: [Extra]
+- p: [30, 31]
+  k: M Click
+  l: [Button]
+- p: [30, 31]
+  k: .
+  l: [Num]
+- p: [30, 31]
+  k: (
+  l: [Sym]
+- p: [30, 31]
+  k: Menu
+  l: [Fun]
+- p: [32, 33]
+  k: {t: Del, h: Fun}
+  l: [Base]
+- p: [32, 33]
+  k: {t: Del, h: Fun}
+  l: [Extra]
+- p: [32, 33]
+  k: M Click
+  l: [Button]
+- p: [32, 33]
+  k: Del
+  l: [Nav]
+- p: [32, 33]
+  k: M Click
+  l: [Mouse]
+- p: [32, 33]
+  k: Mute
+  l: [Media]
