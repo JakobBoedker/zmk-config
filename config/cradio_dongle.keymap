@@ -1,0 +1,6 @@
+// Miryoku keymap for the Ferris Sweep (cradio)
+// https://github.com/manna-harbour/miryoku_zmk
+
+#include "../miryoku/custom_config.h"
+#include "../miryoku/mapping/34/ferris.h"
+#include "../miryoku/miryoku.dtsi"
