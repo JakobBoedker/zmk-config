@@ -147,11 +147,11 @@ layers:
   - {t: Extra, s: tap 2×}
   - {t: Base, s: tap 2×}
   - ''
-  - Redo
-  - Paste
-  - Copy
-  - Cut
-  - Undo
+  - ''
+  - Ctl+Sft+C
+  - Ctl+Sft+S
+  - Ctl+Sft+Space
+  - ''
   - Win
   - Alt
   - Ctrl
