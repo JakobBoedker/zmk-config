@@ -107,7 +107,7 @@ layers:
   - R Click
   - L Click
   Nav:
-  - {t: Boot, s: tap 2×}
+  - {t: Boot, s: 1 press!}
   - {t: Tap, s: tap 2×}
   - {t: Extra, s: tap 2×}
   - {t: Base, s: tap 2×}
@@ -142,7 +142,7 @@ layers:
   - Enter
   - Bksp
   Mouse:
-  - {t: Boot, s: tap 2×}
+  - {t: Boot, s: 1 press!}
   - {t: Tap, s: tap 2×}
   - {t: Extra, s: tap 2×}
   - {t: Base, s: tap 2×}
@@ -177,7 +177,7 @@ layers:
   - R Click
   - L Click
   Media:
-  - {t: Boot, s: tap 2×}
+  - {t: Boot, s: 1 press!}
   - {t: Tap, s: tap 2×}
   - {t: Extra, s: tap 2×}
   - {t: Base, s: tap 2×}
@@ -221,7 +221,7 @@ layers:
   - {t: Base, s: tap 2×}
   - {t: Extra, s: tap 2×}
   - {t: Tap, s: tap 2×}
-  - {t: Boot, s: tap 2×}
+  - {t: Boot, s: 1 press!}
   - ;
   - '4'
   - '5'
@@ -256,7 +256,7 @@ layers:
   - {t: Base, s: tap 2×}
   - {t: Extra, s: tap 2×}
   - {t: Tap, s: tap 2×}
-  - {t: Boot, s: tap 2×}
+  - {t: Boot, s: 1 press!}
   - ':'
   - $
   - '%'
@@ -291,7 +291,7 @@ layers:
   - {t: Base, s: tap 2×}
   - {t: Extra, s: tap 2×}
   - {t: Tap, s: tap 2×}
-  - {t: Boot, s: tap 2×}
+  - {t: Boot, s: 1 press!}
   - F11
   - F4
   - F5
