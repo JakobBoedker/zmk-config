@@ -1,0 +1,21 @@
+// Extra combos on top of Miryoku.
+// Key positions on the Sweep (0-33), left to right, top to bottom:
+//   0  1  2  3  4     5  6  7  8  9
+//  10 11 12 13 14    15 16 17 18 19
+//  20 21 22 23 24    25 26 27 28 29
+//           30 31    32 33
+
+/ {
+  combos {
+    compatible = "zmk,combos";
+
+    // J + K tapped together = Esc (only on the letter layers)
+    combo_jk_esc {
+      key-positions = <16 17>;
+      bindings = <&kp ESC>;
+      layers = <U_BASE U_EXTRA U_TAP>;
+      timeout-ms = <50>;
+      require-prior-idle-ms = <150>;
+    };
+  };
+};
