@@ -308,6 +308,10 @@ path.combo { stroke: #7f7f7f; }
 <a href="#Fun">
 <text x="422" y="244" class="combo hold layer-activator">Fun</text>
 </a></g>
+<g class="combo combopos-2">
+<rect rx="6" ry="6" x="490" y="79" width="28" height="26" class="combo"/>
+<text x="504" y="92" class="combo tap">Esc</text>
+</g>
 </g>
 </g>
 <g transform="translate(762, 0)" class="layer-Button">

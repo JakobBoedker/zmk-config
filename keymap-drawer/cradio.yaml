@@ -353,3 +353,6 @@ combos:
 - p: [32, 33]
   k: Mute
   l: [Media]
+- p: [16, 17]
+  k: Esc
+  l: [Base, Extra, Tap]
