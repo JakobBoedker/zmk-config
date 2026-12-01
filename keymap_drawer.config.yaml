@@ -3,7 +3,7 @@
 parse_config:
   trans_legend: {t: "▽", type: trans}
   raw_binding_map:
-    "&bootloader": {t: "Boot", s: "tap 2×"}
+    "&bootloader": {t: "Boot", s: "1 press!"}
     "&u_to_U_BASE": {t: "Base", s: "tap 2×"}
     "&u_to_U_EXTRA": {t: "Extra", s: "tap 2×"}
     "&u_to_U_TAP": {t: "Tap", s: "tap 2×"}
