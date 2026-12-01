@@ -21,5 +21,6 @@ jobs:
       output_folder: "keymap-drawer"
       draw_args: "cradio:'-s Base Nav Mouse Media Num Sym Fun Button'"
       commit_message: "Update keymap drawing"
-      destination: "commit"
+      destination: "both"
+      artifact_name: "keymap-drawing"
       fail_on_error: true
