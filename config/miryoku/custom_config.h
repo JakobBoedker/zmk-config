@@ -5,6 +5,7 @@
 // See https://github.com/manna-harbour/miryoku_zmk#options
 
 #define MIRYOKU_ALPHAS_QWERTY
+#define MIRYOKU_CLIPBOARD_WIN
 
 // Mouse layer: same as Miryoku's default, but mouse left/down/up are replaced
 // with F13/F14/F15 (mouse right is unchanged).

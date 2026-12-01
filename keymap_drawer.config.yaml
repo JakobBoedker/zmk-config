@@ -1,0 +1,111 @@
+# Settings for keymap-drawer (https://github.com/caksoylar/keymap-drawer),
+# used by .github/workflows/draw-keymap.yml to draw keymap-drawer/cradio.svg
+parse_config:
+  trans_legend: {t: "▽", type: trans}
+  raw_binding_map:
+    "&bootloader": {t: "Boot", s: "tap 2×"}
+    "&u_to_U_BASE": {t: "Base", s: "tap 2×"}
+    "&u_to_U_EXTRA": {t: "Extra", s: "tap 2×"}
+    "&u_to_U_TAP": {t: "Tap", s: "tap 2×"}
+    "&u_to_U_NAV": {t: "Nav", s: "tap 2×"}
+    "&u_to_U_MOUSE": {t: "Mouse", s: "tap 2×"}
+    "&u_to_U_MEDIA": {t: "Media", s: "tap 2×"}
+    "&u_to_U_NUM": {t: "Num", s: "tap 2×"}
+    "&u_to_U_SYM": {t: "Sym", s: "tap 2×"}
+    "&u_to_U_FUN": {t: "Fun", s: "tap 2×"}
+    "&u_macro_u_bt_sel_0": "clear BT 0"
+    "&u_macro_u_bt_sel_1": "clear BT 1"
+    "&u_macro_u_bt_sel_2": "clear BT 2"
+    "&u_macro_u_bt_sel_3": "clear BT 3"
+    "&caps_word": "Caps Word"
+    "&kp LC(Z)": "Undo"
+    "&kp LC(Y)": "Redo"
+    "&kp LC(X)": "Cut"
+    "&kp LC(C)": "Copy"
+    "&kp LC(V)": "Paste"
+    "&mkp MB1": "L Click"
+    "&mkp MB2": "R Click"
+    "&mkp MB3": "M Click"
+    "&mmv MOVE_LEFT": "Mouse ←"
+    "&mmv MOVE_RIGHT": "Mouse →"
+    "&mmv MOVE_UP": "Mouse ↑"
+    "&mmv MOVE_DOWN": "Mouse ↓"
+    "&msc SCRL_LEFT": "Wheel ←"
+    "&msc SCRL_RIGHT": "Wheel →"
+    "&msc SCRL_UP": "Wheel ↑"
+    "&msc SCRL_DOWN": "Wheel ↓"
+  zmk_keycode_map:
+    LSHFT: Shift
+    RSHFT: Shift
+    LCTRL: Ctrl
+    RCTRL: Ctrl
+    LALT: Alt
+    RALT: AltGr
+    LGUI: Win
+    RGUI: Win
+    SPACE: Space
+    RET: Enter
+    BSPC: Bksp
+    DEL: Del
+    ESC: Esc
+    TAB: Tab
+    PSCRN: PrtSc
+    SLCK: ScrLk
+    PAUSE_BREAK: Pause
+    K_APP: Menu
+    APP: Menu
+    C_PP: Play/Pause
+    C_STOP: Stop
+    C_NEXT: Next
+    C_PREV: Prev
+    C_VOL_UP: Vol +
+    C_VOL_DN: Vol −
+    C_MUTE: Mute
+    LEFT: "←"
+    RIGHT: "→"
+    UP: "↑"
+    DOWN: "↓"
+    PG_UP: PgUp
+    PG_DN: PgDn
+    INS: Ins
+    HOME: Home
+    END: End
+    CAPS: Caps
+    LBKT: "["
+    RBKT: "]"
+    LBRC: "{"
+    RBRC: "}"
+    LPAR: "("
+    RPAR: ")"
+    SEMI: ";"
+    COLON: ":"
+    SQT: "'"
+    DQT: "\""
+    COMMA: ","
+    DOT: "."
+    SLASH: "/"
+    FSLH: "/"
+    BSLH: "\\"
+    PIPE: "|"
+    GRAVE: "`"
+    TILDE: "~"
+    MINUS: "-"
+    UNDER: "_"
+    EQUAL: "="
+    PLUS: "+"
+    EXCL: "!"
+    AT: "@"
+    HASH: "#"
+    DLLR: "$"
+    PRCNT: "%"
+    CARET: "^"
+    AMPS: "&"
+    ASTRK: "*"
+    LT: "<"
+    GT: ">"
+    QMARK: "?"
+draw_config:
+  key_w: 64
+  key_h: 56
+  dark_mode: auto
+  n_columns: 2

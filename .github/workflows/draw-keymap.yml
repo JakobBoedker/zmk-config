@@ -1,0 +1,25 @@
+# Draws the Miryoku keymap to keymap-drawer/cradio.svg whenever the keymap changes,
+# using https://github.com/caksoylar/keymap-drawer
+name: Draw keymap
+on:
+  workflow_dispatch:
+  push:
+    paths:
+      - "config/**"
+      - "keymap_drawer.config.yaml"
+      - ".github/workflows/draw-keymap.yml"
+
+jobs:
+  draw:
+    uses: caksoylar/keymap-drawer/.github/workflows/draw-zmk.yml@main
+    permissions:
+      contents: write
+    with:
+      keymap_patterns: "config/cradio.keymap"
+      config_path: "keymap_drawer.config.yaml"
+      west_config_path: ""
+      output_folder: "keymap-drawer"
+      draw_args: "cradio:'-s Base Nav Mouse Media Num Sym Fun Button'"
+      commit_message: "Update keymap drawing"
+      destination: "commit"
+      fail_on_error: true
