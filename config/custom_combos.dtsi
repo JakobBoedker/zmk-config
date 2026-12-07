@@ -9,11 +9,21 @@
   combos {
     compatible = "zmk,combos";
 
-    // J + K tapped together = Esc (only on the letter layers)
+    // J + K tapped together = Esc on QWERTY (Extra)
     combo_jk_esc {
       key-positions = <16 17>;
       bindings = <&kp ESC>;
-      layers = <U_BASE U_EXTRA U_TAP>;
+      layers = <U_EXTRA>;
+      timeout-ms = <50>;
+      require-prior-idle-ms = <150>;
+    };
+
+    // H + comma tapped together = Esc on Colemak-DH (Base, Tap)
+    // One row below J + K, because those positions are N + E here ("ne" is common)
+    combo_hcomma_esc {
+      key-positions = <26 27>;
+      bindings = <&kp ESC>;
+      layers = <U_BASE U_TAP>;
       timeout-ms = <50>;
       require-prior-idle-ms = <150>;
     };
