@@ -3,31 +3,31 @@ layers:
   Base:
   - Q
   - W
-  - E
-  - R
-  - T
-  - Y
-  - U
-  - I
-  - O
+  - F
   - P
+  - B
+  - J
+  - L
+  - U
+  - Y
+  - ''''
   - {t: A, h: Win}
-  - {t: S, h: Alt}
-  - {t: D, h: Ctrl}
-  - {t: F, h: Shift}
+  - {t: R, h: Alt}
+  - {t: S, h: Ctrl}
+  - {t: T, h: Shift}
   - G
-  - H
-  - {t: J, h: Shift}
-  - {t: K, h: Ctrl}
-  - {t: L, h: Alt}
-  - {t: '''', h: Win}
+  - M
+  - {t: N, h: Shift}
+  - {t: E, h: Ctrl}
+  - {t: I, h: Alt}
+  - {t: O, h: Win}
   - {t: Z, h: Button}
   - {t: X, h: AltGr}
   - C
+  - D
   - V
-  - B
-  - N
-  - M
+  - K
+  - H
   - ','
   - {t: ., h: AltGr}
   - {t: /, h: Button}
@@ -355,4 +355,7 @@ combos:
   l: [Media]
 - p: [16, 17]
   k: Esc
-  l: [Base, Extra, Tap]
+  l: [Extra]
+- p: [26, 27]
+  k: Esc
+  l: [Base, Tap]
