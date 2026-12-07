@@ -31,10 +31,10 @@ layers:
   - ','
   - {t: ., h: AltGr}
   - {t: /, h: Button}
-  - {t: Space, h: Nav}
+  - {t: Bksp, h: Nav}
   - {t: Tab, h: Mouse}
   - {t: Enter, h: Sym}
-  - {t: Bksp, h: Num}
+  - {t: Space, h: Num}
   Extra:
   - Q
   - W
@@ -66,11 +66,11 @@ layers:
   - ','
   - {t: ., h: AltGr}
   - {t: /, h: Button}
-  - {t: Space, h: Nav}
+  - {t: Bksp, h: Nav}
   - {t: Tab, h: Mouse}
   - {t: Enter, h: Sym}
-  - {t: Bksp, h: Num}
-  Tap: [Q, W, F, P, B, J, L, U, Y, '''', A, R, S, T, G, M, N, E, I, O, Z, X, C, D, V, K, H, ',', ., /, Space, Tab, Enter, Bksp]
+  - {t: Space, h: Num}
+  Tap: [Q, W, F, P, B, J, L, U, Y, '''', A, R, S, T, G, M, N, E, I, O, Z, X, C, D, V, K, H, ',', ., /, Bksp, Tab, Enter, Space]
   Button:
   - Undo
   - Cut
