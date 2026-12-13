@@ -3,31 +3,31 @@ layers:
   Base:
   - Q
   - W
-  - F
-  - P
-  - B
-  - J
-  - L
-  - U
+  - E
+  - R
+  - T
   - Y
-  - ''''
+  - U
+  - I
+  - O
+  - P
   - {t: A, h: Win}
-  - {t: R, h: Alt}
-  - {t: S, h: Ctrl}
-  - {t: T, h: Shift}
+  - {t: S, h: Alt}
+  - {t: D, h: Ctrl}
+  - {t: F, h: Shift}
   - G
-  - M
-  - {t: N, h: Shift}
-  - {t: E, h: Ctrl}
-  - {t: I, h: Alt}
-  - {t: O, h: Win}
+  - H
+  - {t: J, h: Shift}
+  - {t: K, h: Ctrl}
+  - {t: L, h: Alt}
+  - {t: '''', h: Win}
   - {t: Z, h: Button}
   - {t: X, h: AltGr}
   - C
-  - D
   - V
-  - K
-  - H
+  - B
+  - N
+  - M
   - ','
   - {t: ., h: AltGr}
   - {t: /, h: Button}
@@ -70,7 +70,7 @@ layers:
   - {t: Tab, h: Mouse}
   - {t: Enter, h: Sym}
   - {t: Space, h: Num}
-  Tap: [Q, W, F, P, B, J, L, U, Y, '''', A, R, S, T, G, M, N, E, I, O, Z, X, C, D, V, K, H, ',', ., /, Bksp, Tab, Enter, Space]
+  Tap: [Q, W, E, R, T, Y, U, I, O, P, A, S, D, F, G, H, J, K, L, '''', Z, X, C, V, B, N, M, ',', ., /, Bksp, Tab, Enter, Space]
   Button:
   - Undo
   - Cut
@@ -355,7 +355,4 @@ combos:
   l: [Media]
 - p: [16, 17]
   k: Esc
-  l: [Extra]
-- p: [26, 27]
-  k: Esc
-  l: [Base, Tap]
+  l: [Base, Extra, Tap]
